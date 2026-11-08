@@ -39,7 +39,7 @@ spec:
     spec:
       containers:
       - name: cv-nuxt
-        image: ghcr.io/dilaz/cv-nuxt:2d21a98f281b3909ee3a4eb5da733fc1a98793a0
+        image: ghcr.io/dilaz/cv-nuxt:93099e8bef4cbfcb2f17828afa73634c792cd1bf
         imagePullPolicy: Always
         securityContext:
           allowPrivilegeEscalation: false
